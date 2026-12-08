@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-08",
   "instagram": {
     "handle": "lbbikeclub",
-    "followers": 77
+    "followers": 79
   },
   "facebook": {
     "members": 145,
@@ -22,6 +22,11 @@
     {
       "date": "2026-11-24",
       "instagram_followers": 77,
+      "facebook_members": 145
+    },
+    {
+      "date": "2026-12-08",
+      "instagram_followers": 79,
       "facebook_members": 145
     }
   ]
